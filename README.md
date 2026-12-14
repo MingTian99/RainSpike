@@ -46,6 +46,15 @@ Building upon these representations, we design a Cooperative Spike Modulation Bl
 
 </details>
 
+<a name="updates"></a>
+📢 Updates
+- Training code: The training code will be released after paper acceptance.
+<!--
+Maintainer: the submission date in the source draft is in the future as of
+14 December 2026. Verify the date and status before enabling this entry.
+
+- **Dec. 24, 2026:** Paper submitted.
+--><a name="method"></a>
 <!-- Publish this entry only after confirming the submission date.
 ## News
 
